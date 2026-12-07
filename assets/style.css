@@ -1901,3 +1901,47 @@ details p {
     display:none!important;
   }
 }
+.map {
+  height:520px;
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:0 18px 40px #102d2524;
+}
+.map .leaflet-tile-pane {
+  filter:saturate(.65);
+}
+[data-theme="dark"] .map .leaflet-tile-pane {
+  filter:invert(1) hue-rotate(180deg) saturate(.5) brightness(.9);
+}
+.map-pin span {
+  display:grid;
+  place-items:center;
+  width:34px;
+  height:34px;
+  background:var(--green);
+  border:2px solid var(--yellow);
+  border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);
+  box-shadow:0 4px 10px #0006;
+}
+.map-pin b {
+  color:var(--yellow);
+  font-size:.85rem;
+  transform:rotate(45deg);
+}
+.map-pin:hover span,.map-pin:focus span {
+  background:var(--yellow);
+}
+.map-pin:hover b,.map-pin:focus b {
+  color:var(--deep);
+}
+.map .leaflet-popup-content-wrapper,.map .leaflet-popup-tip {
+  background:var(--paper);
+  color:var(--ink);
+}
+.map-place strong,.map-place span {
+  display:block;
+}
+.map-place+.map-place,div+div>.map-place {
+  margin-top:12px;
+}

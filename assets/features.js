@@ -11,16 +11,34 @@ if (mapBox && window.L) {
   document.querySelectorAll('tr[data-lat]').forEach((row) => {
     const position = `${row.dataset.lat},${row.dataset.lng}`;
     const [name, address, hours] = [...row.cells].map((cell) => cell.textContent.trim());
-    const info = document.createElement('p');
-    info.textContent = `${name}. ${address}. Hours: ${hours}`;
-    if (!places.has(position)) places.set(position, document.createElement('div'));
-    places.get(position).append(info);
+    const info = document.createElement('div');
+    info.className = 'map-place';
+    [['strong', name], ['span', address], ['span', hours]].forEach(([tag, text]) => {
+      const line = document.createElement(tag);
+      line.textContent = text;
+      info.append(line);
+    });
+    if (!places.has(position)) places.set(position, { names: [], popup: document.createElement('div') });
+    places.get(position).names.push(name);
+    places.get(position).popup.append(info);
   });
   const points = [];
-  places.forEach((popup, position) => {
+  places.forEach(({ names, popup }, position) => {
     const point = position.split(',').map(Number);
     points.push(point);
-    L.marker(point).addTo(map).bindPopup(popup);
+    /* A CSS pin needs no image files, so it cannot show up as a broken picture. */
+    const icon = L.divIcon({
+      className: 'map-pin',
+      html: `<span><b>${points.length}</b></span>`,
+      iconSize: [34, 34],
+      iconAnchor: [17, 41],
+      popupAnchor: [0, -38],
+      tooltipAnchor: [0, -38]
+    });
+    L.marker(point, { icon, title: names.join(', '), alt: names.join(', ') })
+      .addTo(map)
+      .bindTooltip(names.join(' · '), { direction: 'top' })
+      .bindPopup(popup);
   });
   map.fitBounds(points, { padding: [30, 30] });
 }
