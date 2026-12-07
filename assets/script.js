@@ -79,3 +79,21 @@ if (toTop) {
   toTop.addEventListener('click', () => window.scrollTo({ top: 0 }));
   update();
 }
+
+/* Dark mode switch; the choice is remembered in this browser. */
+const themeButton = document.querySelector('.theme-toggle');
+if (themeButton) {
+  const root = document.documentElement;
+  const show = () => {
+    const dark = root.dataset.theme === 'dark';
+    themeButton.setAttribute('aria-pressed', String(dark));
+    themeButton.textContent = dark ? '☀️' : '🌙';
+  };
+  themeButton.hidden = false;
+  themeButton.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    show();
+  });
+  show();
+}

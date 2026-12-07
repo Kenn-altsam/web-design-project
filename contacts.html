@@ -14,6 +14,12 @@
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
+    <script>
+      // Apply the saved theme before the page is drawn, to avoid a white flash.
+      let theme; try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme === 'dark' || (!theme && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme = 'dark';
+    </script>
+
     <link rel="stylesheet" href="assets/style.css">
 
     <script src="assets/script.js" defer></script>
@@ -50,6 +56,8 @@
 
           <a href="visit.html" class="nav-cta">Plan your visit</a>
         </nav>
+
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>🌙</button>
       </div>
     </header>
 
