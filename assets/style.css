@@ -197,6 +197,10 @@ button {
   background:#275844;
   color:white;
 }
+
+.site-header nav .nav-cta[aria-current="page"] {
+  color:var(--yellow);
+}
 .menu-toggle {
   display:none;
   background:none;
