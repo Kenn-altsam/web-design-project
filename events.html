@@ -14,7 +14,7 @@
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-    <link rel="stylesheet" href="assets/style.css?v=6">
+    <link rel="stylesheet" href="assets/style.css">
 
     <script src="assets/script.js" defer></script>
   </head>
@@ -24,7 +24,7 @@
 
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="index.html?v=6" aria-label="Almaty home">
+        <a class="brand" href="index.html" aria-label="Almaty home">
           <svg viewBox="0 0 42 36" aria-hidden="true">
             <circle cx="30" cy="9" r="5" fill="currentColor"/>
             <path d="M3 30 16 9l8 13 5-7 11 15H3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
@@ -36,17 +36,19 @@
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">☰</span></button>
 
         <nav id="main-nav" aria-label="Main navigation">
-          <a href="index.html?v=6">Home</a>
+          <a href="index.html">Home</a>
 
-          <a href="discover.html?v=6">Discover</a>
+          <a href="discover.html">Discover</a>
 
-          <a href="history.html?v=6">Our story</a>
+          <a href="history.html">Our story</a>
 
-          <a href="events.html?v=6" aria-current="page">What's on</a>
+          <a href="events.html" aria-current="page">What's on</a>
 
-          <a href="food.html?v=6">Eat & stay</a>
+          <a href="food.html">Eat & stay</a>
 
-          <a href="visit.html?v=6" class="nav-cta">Plan your visit</a>
+          <a href="contacts.html">Contacts</a>
+
+          <a href="visit.html" class="nav-cta">Plan your visit</a>
         </nav>
       </div>
     </header>
@@ -61,7 +63,8 @@
         <p class="lead"> Find a rhythm for your visit, from spring celebrations to a winter day in the mountains. </p>
       </section>
 
-      <section class="wrap section browse-section">
+      <section class="wrap section browse-section" aria-labelledby="ideas-title">
+        <h2 class="sr-only" id="ideas-title">Seasonal ideas</h2>
         <div class="calendar-note">
           <strong> A seasonal guide, not a live event calendar. </strong>
 
@@ -93,7 +96,7 @@
 
             <p class="eyebrow"> City celebrations </p>
 
-            <h2> Nauryz &amp; a fresh start </h2>
+            <h3> Nauryz &amp; a fresh start </h3>
 
             <p> Spring is a time to look for Nauryz celebrations and enjoy the city’s parks as the season changes. Check the city’s announcements for the programme. </p>
 
@@ -105,11 +108,11 @@
 
             <p class="eyebrow"> City walks </p>
 
-            <h2> Take the long way home </h2>
+            <h3> Take the long way home </h3>
 
             <p> Build an evening around a walk on Panfilov Street, a café stop and time to explore the centre at your own pace. </p>
 
-            <a class="text-link" href="discover.html?v=6#panfilov"> Explore the place </a>
+            <a class="text-link" href="discover.html#panfilov"> Explore the place </a>
           </article>
 
           <article class="event-card" data-season="autumn">
@@ -117,7 +120,7 @@
 
             <p class="eyebrow"> Parks &amp; museums </p>
 
-            <h2> A city turning gold </h2>
+            <h3> A city turning gold </h3>
 
             <p> Spend a slower day between tree-lined streets and museum galleries. Keep some of the afternoon free for whatever catches your eye. </p>
 
@@ -129,7 +132,7 @@
 
             <p class="eyebrow"> Mountain season </p>
 
-            <h2> Find your snow day </h2>
+            <h3> Find your snow day </h3>
 
             <p> Shymbulak is the city’s mountain escape for winter sports. Check the resort’s own information for opening, snow and ticket details. </p>
 
@@ -141,7 +144,7 @@
 
             <p class="eyebrow"> Arts &amp; performance </p>
 
-            <h2> An evening at the theatre </h2>
+            <h3> An evening at the theatre </h3>
 
             <p>Explore Almaty Theatre’s programme and choose a performance that fits your visit. The venue is on Al-Farabi Avenue.</p>
 
@@ -153,7 +156,7 @@
 
             <p class="eyebrow"> Art &amp; exhibitions </p>
 
-            <h2> See something new </h2>
+            <h3> See something new </h3>
 
             <p> Build a gallery or museum visit into your city day. Go directly to the venue’s programme for current exhibitions. </p>
 
@@ -169,14 +172,14 @@
           <h2> Make room for Almaty. </h2>
         </div>
 
-        <a class="button yellow" href="visit.html?v=6"> Plan your visit </a>
+        <a class="button yellow" href="visit.html"> Plan your visit </a>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap footer-top">
         <div>
-          <a class="brand" href="index.html?v=6">
+          <a class="brand" href="index.html">
             <svg viewBox="0 0 42 36" aria-hidden="true">
               <circle cx="30" cy="9" r="5" fill="currentColor"/>
               <path d="M3 30 16 9l8 13 5-7 11 15H3Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
@@ -189,15 +192,17 @@
         </div>
 
         <nav aria-label="Footer navigation">
-          <a href="discover.html?v=6">Discover</a>
+          <a href="discover.html">Discover</a>
 
-          <a href="history.html?v=6">Our story</a>
+          <a href="history.html">Our story</a>
 
-          <a href="events.html?v=6">What's on</a>
+          <a href="events.html">What's on</a>
 
-          <a href="food.html?v=6">Eat & stay</a>
+          <a href="food.html">Eat & stay</a>
 
-          <a href="visit.html?v=6">Plan your visit</a>
+          <a href="contacts.html">Contacts</a>
+
+          <a href="visit.html">Plan your visit</a>
         </nav>
 
         <div class="footer-location">
@@ -212,7 +217,7 @@
       <div class="wrap footer-bottom">
         <p>© 2026 Almaty city guide · Student project · Independent of the city tourism office</p>
 
-        <a href="visit.html?v=6#credits">Sources & photo credits</a>
+        <a href="visit.html#credits">Sources & photo credits</a>
 
         <a href="#main">Back to top</a>
       </div>

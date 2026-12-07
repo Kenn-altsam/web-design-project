@@ -1,19 +1,21 @@
 /* Progressive enhancement: the pages and navigation also work without JavaScript. */
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#main-nav');
-menuButton.hidden = false;
-menuButton.addEventListener('click', () => {
-  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
-  navigation.classList.toggle('is-open', !isOpen);
-});
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-    menuButton.setAttribute('aria-expanded', 'false');
-    navigation.classList.remove('is-open');
-    menuButton.focus();
-  }
-});
+if (menuButton && navigation) {
+  menuButton.hidden = false;
+  menuButton.addEventListener('click', () => {
+    const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!isOpen));
+    navigation.classList.toggle('is-open', !isOpen);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+      menuButton.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('is-open');
+      menuButton.focus();
+    }
+  });
+}
 
 /* Each filter button updates its pressed state and the matching content cards. */
 document.querySelectorAll('[data-filter-group]').forEach((group) => {
@@ -33,7 +35,7 @@ document.querySelectorAll('[data-filter-group]').forEach((group) => {
       button.classList.toggle('active', selected);
       button.setAttribute('aria-pressed', String(selected));
     });
-    result.textContent = type === 'category' ? `${count} places to explore` : `${count} ideas for your visit`;
+    if (result) result.textContent = type === 'category' ? `${count} places to explore` : `${count} ideas for your visit`;
   }
   group.addEventListener('click', (event) => {
     const button = event.target.closest('[data-filter]');
@@ -59,9 +61,12 @@ if (dayPicker) {
       option.classList.toggle('active', selected);
       option.setAttribute('aria-pressed', String(selected));
     });
-    document.querySelector('#itinerary-status').textContent = `A suggested ${days}-day visit`;
+    const status = document.querySelector('#itinerary-status');
+    if (status) status.textContent = `A suggested ${days}-day visit`;
   });
   const printButton = document.querySelector('.print-plan');
-  printButton.hidden = false;
-  printButton.addEventListener('click', () => window.print());
+  if (printButton) {
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+  }
 }
