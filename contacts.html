@@ -23,6 +23,9 @@
     <link rel="stylesheet" href="assets/style.css">
 
     <script src="assets/script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+    <script src="assets/features.js" defer></script>
   </head>
 
   <body>
@@ -69,6 +72,7 @@
 
       <section class="wrap section" aria-labelledby="places-title">
         <h2 id="places-title">Places and opening hours</h2>
+        <div class="map" aria-label="Map of places listed in the table" hidden></div>
         <div class="table-scroll">
           <table class="contacts-table">
             <caption>Addresses, hours and links for places in Almaty</caption>
@@ -76,61 +80,61 @@
               <tr><th scope="col">Place</th><th scope="col">Address</th><th scope="col">Hours</th><th scope="col">Link</th></tr>
             </thead>
             <tbody>
-            <tr>
+            <tr data-lat="43.2610" data-lng="76.9430">
               <th scope="row">Sandyq</th>
               <td>55 Abylai Khan Avenue</td>
               <td>Daily from 12:00 to 00:00 or 01:00</td>
               <td><a href="https://sandyq.kz/contacts">Official website<span class="sr-only">: Sandyq</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2610" data-lng="76.9430">
               <th scope="row">Tary</th>
               <td>55 Abylai Khan Avenue</td>
               <td>Until 22:00</td>
               <td><a href="https://sandyqgroup.com/en/tary/">Official website<span class="sr-only">: Tary</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2268" data-lng="76.9468">
               <th scope="row">Almaty Theatre</th>
               <td>30 Al-Farabi Avenue</td>
               <td>10:00–22:00</td>
               <td><a href="https://almatytheatre.kz/">Official website<span class="sr-only">: Almaty Theatre</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2362" data-lng="76.9194">
               <th scope="row">Kasteyev State Museum of Arts</th>
               <td>Koktem-3 microdistrict, 22/1</td>
               <td>Tue–Sun 10:00–18:00; closed Mondays and the last day of the month</td>
               <td><a href="https://gmirk.kz/">Official website<span class="sr-only">: Kasteyev State Museum of Arts</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.1283" data-lng="77.0806">
               <th scope="row">Shymbulak</th>
               <td>640/B Kerey-Zhanibek Khandar Street</td>
               <td>Medeu–Shymbulak gondola 9:00–18:00</td>
               <td><a href="https://shymbulak.com/">Official website<span class="sr-only">: Shymbulak</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.1576" data-lng="77.0590">
               <th scope="row">Medeu</th>
               <td>465 Kerey-Zhanibek Khandar Street</td>
               <td>Skating 10:00–16:00 and 18:00–23:00; closed Mondays</td>
               <td><a href="https://medeu.kz/">Website<span class="sr-only">: Medeu</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2640" data-lng="76.9545">
               <th scope="row">Green Bazaar</th>
               <td>53 Zhibek Zholy</td>
               <td>Tue–Sun 9:00–19:00; Monday usually closed</td>
               <td><a href="discover.html#bazaar">About the place<span class="sr-only">: Green Bazaar</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2330" data-lng="76.9760">
               <th scope="row">Kök Töbe</th>
               <td>104B Dostyk Avenue</td>
               <td>Varies by day, from late morning to evening</td>
               <td><a href="https://koktobe.com/">Website<span class="sr-only">: Kök Töbe</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2504" data-lng="76.9512">
               <th scope="row">Central Stand Up Club</th>
               <td>71 Kabanbay Batyr Street (corner of Kunaev Street)</td>
               <td>19:00–01:00</td>
               <td><a href="https://www.standupclub.kz/contacts">Official website<span class="sr-only">: Central Stand Up Club</span></a></td>
             </tr>
-            <tr>
+            <tr data-lat="43.2493" data-lng="76.9456">
               <th scope="row">Abay Opera and Ballet Theatre</th>
               <td>110 Kabanbay Batyr Street</td>
               <td>Box office daily 10:00–18:00 (break 14:00–15:00)</td>

@@ -47,7 +47,7 @@ document.querySelectorAll('[data-filter-group]').forEach((group) => {
   }
 });
 
-/* The itinerary is fully local: there are no forms, accounts or network requests. */
+/* The itinerary is fully local: it uses no forms, accounts or network requests. */
 const dayPicker = document.querySelector('.day-picker');
 if (dayPicker) {
   dayPicker.hidden = false;
