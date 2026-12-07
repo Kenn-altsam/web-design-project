@@ -70,3 +70,12 @@ if (dayPicker) {
     printButton.addEventListener('click', () => window.print());
   }
 }
+
+/* Show the "back to top" button after the visitor scrolls down. */
+const toTop = document.querySelector('.to-top');
+if (toTop) {
+  const update = () => { toTop.hidden = window.scrollY < 400; };
+  window.addEventListener('scroll', update, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0 }));
+  update();
+}
