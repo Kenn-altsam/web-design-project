@@ -28,8 +28,8 @@ history.html   City history timeline, Dimash Qudaibergen, Ninety One, @bydastann
 events.html    Seasonal ideas and cultural programmes.
 food.html      Local dishes, cafes and stay options.
 visit.html     Practical information, 3-day itinerary picker, sources and credits.
-contacts.html  Addresses and opening hours table, interactive map, current
-               weather for Almaty and Shymbulak, FAQ.
+contacts.html  Table of addresses, opening hours and links to the official
+               websites of the places in this guide.
 
 LAYOUT AND SEMANTICS
 Semantic HTML5: header, nav, main, section, article, aside, figure, footer.
