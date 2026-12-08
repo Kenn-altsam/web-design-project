@@ -9,7 +9,7 @@ DIVISION OF RESPONSIBILITIES
 
 Member 1: discover.html (category filters, "My route"), events.html (seasonal
           filter), food.html, visit.html (itinerary picker, print styles).
-Member 2: index.html, history.html, contacts.html (contacts table, map,
+Member 2: index.html, history.html, contacts.html (contacts table,
           weather), dark mode toggle, image selection and photo credits.
 Shared:   assets/style.css (each member styles their own pages), global
           navigation, header and footer, README, presentation.
