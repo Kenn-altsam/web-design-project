@@ -5,6 +5,9 @@ TEAM
 Member 1: Kenzhe Altynbek - student login: xaltynk00
 Member 2: Alizhan Tulep - student login: xtulepa00
 
+GITHUB REPOSITORY
+https://github.com/Kenn-altsam/web-design-project
+
 DIVISION OF RESPONSIBILITIES 
 
 Member 1: discover.html (category filters, "My route"), events.html (seasonal
